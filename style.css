@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    text-align: center;
+}
+
+/* Navigation Menu */
+nav {
+    background-color: #333;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Heading */
+h1 {
+    color: blue;
+    margin-top: 30px;
+}
+
+/* Paragraph */
+p {
+    font-size: 18px;
+    color: #333;
+}
+
+/* Image */
+img {
+    width: 400px;
+    max-width: 90%;
+    border-radius: 10px;
+}
+
+/* Form */
+form {
+    margin: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
